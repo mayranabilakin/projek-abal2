@@ -1,2 +1,2 @@
-# coba2lds-lp
+# projek-abal2
 dicoba pusing gadicoba penasaran
